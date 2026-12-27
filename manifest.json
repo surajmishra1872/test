@@ -1,0 +1,11 @@
+{
+  "name": "ScioTV Post Studio",
+  "short_name": "ScioTV",
+  "description": "ScioTV Post Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0a1934",
+  "background_color": "#0a1934",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
